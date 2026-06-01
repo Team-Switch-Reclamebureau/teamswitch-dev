@@ -1,0 +1,23 @@
+{
+	"name": "switch/marquee",
+	"title": "Marquee",
+	"description": "Text sliding across the screen",
+	"category": "switch-block",
+	"icon": "megaphone",
+	"apiVersion": 3,
+	"keywords": ["marquee", "switch"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "marquee.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

@@ -1,0 +1,25 @@
+{
+	"name": "switch/info",
+	"title": "Info",
+	"description": "What You See Is What You Get",
+	"category": "switch-content",
+	"icon": "text",
+	"apiVersion": 3,
+	"keywords": ["info", "switch"],
+	"parent": ["switch/column"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "info.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": false,
+		"className": false,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

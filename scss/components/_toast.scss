@@ -1,0 +1,108 @@
+#toast-container {
+	position: fixed;
+	bottom: 1rem;
+	right: 1rem;
+	z-index: 1000;
+	display: flex;
+	flex-direction: column-reverse;
+	gap: 0.5rem;
+	width: 30rem;
+	max-width: calc(100% - 2rem);
+
+	.toast {
+		background-color: var(--base);
+		color: var(--base-text);
+		@include shape;
+		@include shadow;
+		padding: 1rem;
+		min-height: 5rem;
+		animation: slide-in 0.3s ease-out forwards;
+
+		display: flex;
+		align-items: center;
+		justify-content: flex-start;
+		gap: 1rem;
+
+		.toast-icon {
+			order: -1;
+			width: 1.25rem;
+			height: 1.25rem;
+			margin-left: 0.25rem;
+			mask-image: url('../img/icon/feather/info.svg');
+			mask-size: contain;
+			mask-repeat: no-repeat;
+			mask-position: center;
+			background-color: var(--accent);
+		}
+		.btn {
+			margin-left: auto;
+		}
+
+		&.success .toast-icon {
+			background-color: var(--cl-success);
+			mask-image: url('../img/icon/feather/check-circle.svg');
+		}
+
+		&.warning .toast-icon {
+			background-color: var(--cl-warning);
+			mask-image: url('../img/icon/feather/alert-circle.svg');
+		}
+
+		&.error .toast-icon {
+			background-color: var(--cl-error);
+			mask-image: url('../img/icon/feather/alert-triangle.svg');
+		}
+
+		&.fade-out {
+			transition: opacity 0.3s ease-out;
+			opacity: 0.5;
+		}
+
+		&.auto-dismiss {
+			position: relative;
+			animation: fade-out 0.3s var(--toast-delay) ease-out;
+
+			&::after {
+				content: '';
+				position: absolute;
+				bottom: 0;
+				left: max(var(--br), 16px);
+				right: max(var(--br), 16px);
+				height: 4px;
+				background-color: var(--accent);
+				transform-origin: left;
+				border-radius: inherit;
+				animation: progress var(--toast-delay) ease forwards;
+			}
+		}
+	}
+}
+
+@keyframes slide-in {
+	from {
+		transform: translateY(100%);
+		opacity: 0;
+	}
+	to {
+		transform: translateY(0);
+		opacity: 1;
+	}
+}
+
+@keyframes fade-out {
+	from {
+		opacity: 1;
+	}
+	to {
+		opacity: 0;
+	}
+}
+
+@keyframes progress {
+	from {
+		transform: scaleX(1);
+	}
+	to {
+		transform: scaleX(0);
+	}
+}

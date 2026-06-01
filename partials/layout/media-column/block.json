@@ -1,0 +1,24 @@
+{
+	"name": "switch/media-column",
+	"title": "Media-column",
+	"description": "A column for media",
+	"category": "switch-layout",
+	"icon": "editor-justify",
+	"apiVersion": 3,
+	"keywords": ["media-column", "switch"],
+	"parent": ["switch/hero", "switch/columns"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "media-column.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": false,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

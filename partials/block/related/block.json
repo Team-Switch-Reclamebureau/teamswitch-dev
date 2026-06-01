@@ -1,0 +1,23 @@
+{
+	"name": "switch/related",
+	"title": "Related",
+	"description": "All related block",
+	"category": "switch-block",
+	"icon": "ellipsis",
+	"apiVersion": 3,
+	"keywords": ["related", "switch"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "related.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

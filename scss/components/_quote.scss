@@ -1,0 +1,73 @@
+.quote {
+	position: relative;
+	isolation: isolate;
+	container-type: inline-size;
+	height: 100%;
+	width: 100%;
+	margin-bottom: auto;
+	@include shape;
+	transition: all var(--transition-duration) ease;
+
+	background-color: var(--alt);
+	color: var(--alt-text);
+
+	display: grid;
+	grid-template-columns: 1fr;
+	grid-template-rows: auto 1fr auto;
+	grid-template-areas:
+		'quote'
+		'author';
+	justify-content: center;
+	align-items: center;
+
+	.quote-text {
+		position: relative;
+		grid-area: quote;
+		padding: 2rem;
+		font-style: italic;
+		font-weight: regular;
+		font-size: 1.2rem;
+		line-height: 1.4;
+
+		&::before,
+		&::after {
+			content: '';
+			position: absolute;
+			inset: 1rem;
+			opacity: 0.125;
+			background-color: var(--alt-text);
+			mask-image: url('../img/icon/quotes.svg');
+			mask-repeat: no-repeat;
+			mask-position: top left;
+			mask-size: 4rem;
+			z-index: -1;
+			transition: all var(--transition-duration) ease;
+		}
+		&::after {
+			rotate: 180deg;
+		}
+	}
+	.author {
+		grid-area: author;
+		padding: 2rem;
+		padding-top: 0;
+		@include shape;
+		display: flex;
+		align-items: center;
+		gap: 0 1rem;
+
+		.image-container {
+			width: 4rem;
+			height: 4rem;
+			overflow: hidden;
+			border-radius: 50%;
+			flex-shrink: 0;
+
+			img {
+				width: 100%;
+				height: 100%;
+				object-fit: cover;
+			}
+		}
+	}
+}

@@ -1,0 +1,17 @@
+section.related {
+	.wrapper {
+		.introduction {
+		}
+
+		> .btn-container {
+			@include padding-block;
+			padding-bottom: 0 !important;
+		}
+
+		@include desktop {
+			.card:nth-of-type(4) {
+				display: none;
+			}
+		}
+	}
+}

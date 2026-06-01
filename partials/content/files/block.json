@@ -1,0 +1,24 @@
+{
+	"name": "switch/files",
+	"title": "Files",
+	"description": "Files",
+	"category": "switch-content",
+	"icon": "paperclip",
+	"apiVersion": 3,
+	"keywords": ["files", "switch"],
+	"parent": ["switch/column"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "files.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

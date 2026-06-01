@@ -1,0 +1,10 @@
+.gform_wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    form {
+        width: 100%;
+    }
+}

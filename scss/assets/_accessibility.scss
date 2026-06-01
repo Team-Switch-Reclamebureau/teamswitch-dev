@@ -1,0 +1,64 @@
+// wcag
+:focus-visible {
+	outline: 2px solid var(--accent, var(--cl-primary));
+	outline-offset: 2px;
+}
+
+// transition + prefers-reduced-motion accessibility
+@media (prefers-reduced-motion: reduce) {
+	*,
+	*::before,
+	*::after {
+		transition: none !important;
+	}
+}
+
+.visually-hidden {
+	position: absolute;
+	left: -10000px;
+	top: auto;
+}
+
+.screen-reader {
+	position: absolute;
+	left: -10000px;
+	top: auto;
+	z-index: 999;
+
+	@include padding;
+	padding-block: 32px;
+
+	&:focus-within {
+		position: relative;
+		left: auto;
+		top: auto;
+	}
+
+	p {
+		padding: 0;
+		margin: 0;
+
+		a {
+			padding: 0;
+			margin: 0;
+			text-decoration: underline;
+		}
+	}
+}
+
+input:focus-visible,
+a:focus-visible,
+.button:focus-visible,
+button:focus-visible,
+.hamburger:focus-visible,
+.services-list li:focus-visible,
+.services-list li a:focus-visible {
+	// z-index: 2;
+	box-shadow: 0 0 0 2px var(--cl-background-alt),
+		0 0 0 6px var(--cl-foreground-alt) !important
+	;
+}
+
+input:focus-visible {
+	box-shadow: none !important;
+}

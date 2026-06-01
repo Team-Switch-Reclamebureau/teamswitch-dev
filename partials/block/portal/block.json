@@ -1,0 +1,24 @@
+{
+	"$schema": "https://raw.githubusercontent.com/AdvancedCustomFields/schemas/refs/heads/main/json/block.json",
+	"name": "switch/portal",
+	"title": "GSAP Portal",
+	"description": "Immersive image reveal",
+	"category": "switch-block",
+	"icon": "",
+	"apiVersion": 3,
+	"keywords": ["portal", "switch"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "portal.php"
+	},
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {},
+	"viewScript": ["gsap", "scrollTrigger", "file:./portal.js"]
+}

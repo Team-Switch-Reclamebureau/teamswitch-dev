@@ -1,0 +1,30 @@
+section.cta {
+	overflow: hidden;
+
+	.wrapper {
+		background: linear-gradient(to left, var(--cl-secondary) 0%, var(--cl-secondary) 50%, var(--cl-primary) 50%, var(--cl-primary) 100%);
+		padding: 0;
+
+		@include tablet {
+			display: grid;
+			grid-template-columns: 1fr 1fr;
+			place-items: center;
+		}
+
+		.text-container {
+			padding-block: 2rem !important;
+			@include padding;
+		}
+		
+		.btn-container {
+			padding-block: 2rem !important;
+			@include padding;
+
+			@include tablet {
+				position: relative;
+				isolation: isolate;
+				background-color: transparent;
+			}
+		}
+	}
+}

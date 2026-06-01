@@ -1,0 +1,24 @@
+{
+	"name": "switch/form",
+	"title": "Form",
+	"description": "Display a Gravity Forms form",
+	"category": "switch-content",
+	"icon": "edit",
+	"apiVersion": 3,
+	"keywords": ["form", "switch"],
+	"parent": ["switch/column"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "form.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

@@ -1,0 +1,24 @@
+{
+	"name": "switch/faq",
+	"title": "FAQ",
+	"description": "Questions and Answers",
+	"category": "switch-content",
+	"icon": "editor-help",
+	"apiVersion": 3,
+	"keywords": ["faq", "switch"],
+	"parent": ["switch/column", "switch/section"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "faq.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

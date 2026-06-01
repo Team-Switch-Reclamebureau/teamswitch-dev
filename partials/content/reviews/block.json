@@ -1,0 +1,24 @@
+{
+	"name": "switch/reviews",
+	"title": "Reviews",
+	"description": "Show random reviews",
+	"category": "switch-content",
+	"icon": "star-filled",
+	"apiVersion": 3,
+	"keywords": ["reviews", "switch"],
+	"parent": ["switch/column"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "reviews.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

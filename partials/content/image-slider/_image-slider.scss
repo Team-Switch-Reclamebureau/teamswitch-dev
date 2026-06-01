@@ -1,0 +1,10 @@
+div.image-slider {
+	overflow: hidden;
+	@include shape;
+
+	.slide {
+		.image-container {
+			// border-radius: 0;
+		}
+	}
+}

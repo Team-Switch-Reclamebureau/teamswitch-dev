@@ -1,0 +1,24 @@
+{
+	"name": "switch/steps",
+	"title": "Steps",
+	"description": "Numbered steps",
+	"category": "switch-content",
+	"icon": "editor-ol",
+	"apiVersion": 3,
+	"keywords": ["steps", "switch"],
+	"parent": ["switch/column"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "steps.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

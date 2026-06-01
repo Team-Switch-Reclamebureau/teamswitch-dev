@@ -1,0 +1,24 @@
+{
+	"name": "switch/image",
+	"title": "Image",
+	"description": "Just an image",
+	"category": "switch-content",
+	"icon": "format-image",
+	"apiVersion": 3,
+	"keywords": ["image", "switch"],
+	"parent": ["switch/section", "switch/column", "switch/media-column"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "image.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

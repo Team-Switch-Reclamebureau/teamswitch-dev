@@ -1,0 +1,23 @@
+{
+	"name": "switch/styleguide",
+	"title": "Styleguide",
+	"description": "Quickly check the color contrast and fonts",
+	"category": "switch-block",
+	"icon": "",
+	"apiVersion": 3,
+	"keywords": ["styleguide", "switch"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "styleguide.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": false,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

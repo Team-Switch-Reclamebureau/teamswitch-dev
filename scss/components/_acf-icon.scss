@@ -1,0 +1,49 @@
+.acf-icon {
+	--_icon-size: 32;
+	--_icon-color: var(--accent);
+	height: calc(var(--_icon-size) * 1px);
+	max-width: $size-max-text-width;
+
+	display: flex;
+	flex-direction: column;
+
+	.dashicons {
+		font-size: calc(var(--_icon-size) * 1px);
+		width: auto;
+		height: var(--_icon-size);
+
+		&::before {
+			height: 100%;
+			width: auto;
+			color: var(--_icon-color);
+		}
+	}
+
+	img {
+		height: calc(var(--_icon-size) * 1px);
+		width: calc(var(--_icon-size) * 1px);
+	}
+	svg {
+		height: calc(var(--_icon-size) * 1px);
+		aspect-ratio: 1 / 1;
+
+		path {
+			fill: var(--_icon-color);
+		}
+	}
+}
+
+.start .acf-icon {
+	align-items: flex-start;
+	margin-inline: 0 auto;
+}
+
+.center .acf-icon {
+	align-items: center;
+	margin-inline: auto;
+}
+
+.end .acf-icon {
+	align-items: flex-end;
+	margin-inline: auto 0;
+}

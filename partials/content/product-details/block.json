@@ -1,0 +1,24 @@
+{
+	"name": "switch/product-details",
+	"title": "Product details",
+	"description": "Showcase a product and highlight details",
+	"category": "switch-content",
+	"icon": "info-outline",
+	"apiVersion": 3,
+	"parent": ["switch/column"],
+	"keywords": ["product-details", "switch"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "product-details.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

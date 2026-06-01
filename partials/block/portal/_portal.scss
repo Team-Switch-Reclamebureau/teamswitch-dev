@@ -1,0 +1,48 @@
+section.portal {
+	overflow: hidden;
+	padding-inline: 0;
+
+	.portal {
+		position: relative;
+		width: 100%;
+		height: 100vh;
+		mask-image: url('../partials/block/portal/portal.svg');
+		mask-position: center;
+		mask-repeat: no-repeat;
+
+		display: flex;
+		flex-direction: column;
+		justify-content: flex-end;
+
+		img {
+			position: absolute;
+			width: 100%;
+			height: 100%;
+			object-fit: cover;
+		}
+
+		.acf-innerblocks-container {
+			background-color: transparent;
+			@include padding;
+			// position: absolute;
+			// right: 2rem;
+			// bottom: 2rem;
+			// width: calc(100% - 4rem);
+			// height: max-content;
+
+			// .column {
+			//     height: max-content;
+			// }
+		}
+	}
+}
+
+.block-editor {
+	section.portal {
+		.portal {
+			mask-image: none !important;
+			width: 100%;
+			height: 100%;
+		}
+	}
+}

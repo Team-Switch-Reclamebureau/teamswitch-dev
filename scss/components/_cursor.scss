@@ -1,0 +1,46 @@
+// body {
+// 	cursor: none;
+// }
+.cursor {
+	position: absolute;
+	height: 64px;
+	width: 64px;
+	background-color: #21212160;
+	border-radius: 100vw;
+	pointer-events: none;
+	user-select: none;
+	transition-duration: 150ms;
+	transition-timing-function: ease-out;
+	// transition-property: top, left, transform, width, height, scale, background-color;
+	// transform: translate(0, 0);
+	transform: translate(-50%, -50%);
+	transform-origin: top left;
+
+	&.hover {
+		background-color: #212121;
+		scale: 1.5;
+	}
+
+	span {
+		top: 50%;
+		left: 50%;
+		transform: translate(-50%, -50%);
+		position: absolute;
+		color: white;
+        line-height: 1;
+        width: 100%;
+        text-align: center;
+	}
+
+	&::after {
+		content: '';
+		position: absolute;
+		top: 50%;
+		left: 50%;
+		transform: translate(-50%, -50%);
+		height: 4px;
+		width: 4px;
+		background-color: #212121;
+		border-radius: 100vw;
+	}
+}

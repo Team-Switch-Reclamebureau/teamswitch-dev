@@ -1,0 +1,23 @@
+{
+	"name": "switch/hero",
+	"title": "Hero",
+	"description": "All hero block",
+	"category": "switch-block",
+	"icon": "superhero-alt",
+	"apiVersion": 3,
+	"keywords": ["hero", "switch"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "hero.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

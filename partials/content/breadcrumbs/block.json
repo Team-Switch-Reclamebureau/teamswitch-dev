@@ -1,0 +1,24 @@
+{
+	"name": "switch/breadcrumbs",
+	"title": "Breadcrumbs",
+	"description": "All breadcrumbs block",
+	"category": "switch-content",
+	"icon": "admin-multisite",
+	"apiVersion": 3,
+	"keywords": ["breadcrumbs", "switch"],
+	"parent": ["switch/column"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "breadcrumbs.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

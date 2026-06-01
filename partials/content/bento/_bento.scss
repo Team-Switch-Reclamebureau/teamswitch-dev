@@ -1,0 +1,121 @@
+.bento-container {
+	padding: 0;
+	display: grid;
+	grid-template-columns: 1fr;
+	grid-auto-rows: auto;
+	grid-auto-flow: dense;
+	@include gap;
+
+	@include mobile {
+		grid-template-columns: repeat(2, 1fr);
+		grid-auto-rows: 1fr;
+	}
+
+	@include tablet {
+		grid-template-columns: repeat(3, 1fr);
+		grid-auto-rows: 1fr;
+	}
+
+	.box {
+		position: relative;
+		@include padding;
+		@include shape;
+		height: 100%;
+		width: 100%;
+		min-height: 15rem;
+		@include mobile {
+			aspect-ratio: 1 / 1;
+		}
+		container-type: inline-size;
+		overflow: hidden;
+
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		flex-shrink: 1;
+
+		&[href] {
+			text-decoration: none;
+
+			&::after {
+				content: '';
+				position: absolute;
+				top: 0;
+				right: 0;
+				width: 4rem;
+				height: 4rem;
+				background-color: currentColor;
+				mask-image: url('../img/icon/feather/arrow-up-right.svg');
+				mask-size: 2rem;
+				mask-position: center;
+				mask-repeat: no-repeat;
+				z-index: 2;
+				transition: transform var(--transition-duration) ease;
+			}
+
+			&:hover {
+				&::after {
+					transform: translate(0.25rem, -0.25rem);
+				}
+				.background-image {
+					transform: scale(1.075);
+				}
+			}
+		}
+
+		&.start {
+			justify-content: flex-start;
+		}
+
+		&.center {
+			justify-content: center;
+		}
+
+		&.end {
+			justify-content: flex-end;
+		}
+
+		&.tall {
+			@include tablet {
+				grid-row: span 2;
+				aspect-ratio: auto;
+			}
+		}
+
+		&.wide {
+			// grid-row: span 2;
+			@include mobile {
+				grid-column: span 2;
+				aspect-ratio: auto;
+			}
+		}
+
+		&.large {
+			@include mobile {
+				grid-column: span 2;
+				grid-row: span 2;
+			}
+		}
+
+		.background-image {
+			position: absolute;
+			inset: 0;
+			width: 100%;
+			height: 100%;
+			object-fit: cover;
+			transition: transform var(--transition-duration) ease;
+		}
+
+		.image {
+			max-width: 10rem;
+			max-height: 10rem;
+			width: 100%;
+			height: 100%;
+			object-fit: contain;
+		}
+
+		.text-container {
+			// @include outline;
+		}
+	}
+}

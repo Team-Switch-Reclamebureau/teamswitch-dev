@@ -1,0 +1,24 @@
+{
+	"$schema": "https://raw.githubusercontent.com/AdvancedCustomFields/schemas/refs/heads/main/json/block.json",
+	"name": "switch/bento",
+	"title": "Bento",
+	"description": "Bento box layout",
+	"category": "switch-content",
+	"icon": "tagcloud",
+	"apiVersion": 3,
+	"keywords": ["bento", "switch"],
+	"parent": ["switch/column"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "bento.php"
+	},
+	"supports": {
+		"align": false,
+		"anchor": false,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

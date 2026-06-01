@@ -1,0 +1,59 @@
+{
+    "key": "group_6555f9d73817c",
+    "title": "Block: Related",
+    "fields": [
+        {
+            "key": "field_6555f9d79334b",
+            "label": "Background color",
+            "name": "background_color",
+            "aria-label": "",
+            "type": "select",
+            "instructions": "",
+            "required": 0,
+            "conditional_logic": 0,
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "choices": {
+                "bg-white": "White",
+                "bg-light": "Light",
+                "bg-shape": "White\/Light shape",
+                "bg-shape-2": "White\/Light shape 2",
+                "bg-dark": "Dark",
+                "bg-primary": "Primary",
+                "bg-secondary": "Secondary",
+                "bg-transparent": "Transparent"
+            },
+            "default_value": false,
+            "return_format": "value",
+            "multiple": 0,
+            "allow_null": 0,
+            "ui": 1,
+            "ajax": 0,
+            "placeholder": "",
+            "create_options": 0,
+            "save_options": 0
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "block",
+                "operator": "==",
+                "value": "switch\/related"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "",
+    "show_in_rest": 0,
+    "modified": 1751629221
+}

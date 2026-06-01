@@ -1,0 +1,24 @@
+{
+	"name": "switch/contact",
+	"title": "Contact",
+	"description": "All contact block",
+	"category": "switch-content",
+	"icon": "admin-users",
+	"apiVersion": 3,
+	"keywords": ["contact", "switch"],
+	"parent": ["switch/column"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "contact.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

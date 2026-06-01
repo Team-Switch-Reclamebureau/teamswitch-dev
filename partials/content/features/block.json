@@ -1,0 +1,24 @@
+{
+	"name": "switch/features",
+	"title": "Features",
+	"description": "One or more features",
+	"category": "switch-content",
+	"icon": "editor-ul",
+	"apiVersion": 3,
+	"keywords": ["features", "switch"],
+	"parent": ["switch/column"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "features.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

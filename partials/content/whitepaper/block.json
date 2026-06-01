@@ -1,0 +1,24 @@
+{
+	"$schema": "https://raw.githubusercontent.com/AdvancedCustomFields/schemas/refs/heads/main/json/block.json",
+	"name": "switch/whitepaper",
+	"title": "Whitepaper",
+	"description": "Show a whitepaper for download",
+	"category": "switch-content",
+	"icon": "media-text",
+	"apiVersion": 3,
+	"keywords": ["whitepaper", "switch"],
+	"parent": ["switch/column"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "whitepaper.php"
+	},
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

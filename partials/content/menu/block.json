@@ -1,0 +1,24 @@
+{
+	"name": "switch/menu",
+	"title": "Menu",
+	"description": "Show menu options as a list",
+	"category": "switch-content",
+	"icon": "menu",
+	"apiVersion": 3,
+	"parent": ["switch/column"],
+	"keywords": ["menu", "switch"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "menu.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

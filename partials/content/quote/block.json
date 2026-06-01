@@ -1,0 +1,25 @@
+{
+	"name": "switch/quote",
+	"title": "Quote",
+	"description": "All quote block",
+	"category": "switch-content",
+	"icon": "format-quote",
+	"apiVersion": 3,
+	"keywords": ["quote", "switch"],
+	"parent": ["switch/column"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "quote.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": false,
+		"className": false,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

@@ -1,0 +1,6 @@
+# files and folders to ignore when pushing to git
+.DS_Store
+
+# compiled css
+/css/
+# woocommerce-cheat-sheet.txt

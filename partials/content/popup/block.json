@@ -1,0 +1,24 @@
+{
+	"$schema": "https://raw.githubusercontent.com/AdvancedCustomFields/schemas/refs/heads/main/json/block.json",
+	"name": "switch/popup",
+	"title": "Popup",
+	"description": "Create a popup with an optional form",
+	"category": "switch-content",
+	"icon": "align-wide",
+	"apiVersion": 3,
+	"keywords": ["popup", "switch"],
+	"parent": ["switch/column"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "popup.php"
+	},
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

@@ -1,0 +1,24 @@
+{
+	"name": "switch/map",
+	"title": "Map",
+	"description": "It's a map",
+	"category": "switch-content",
+	"icon": "location-alt",
+	"apiVersion": 3,
+	"keywords": ["map", "switch"],
+	"parent": ["switch/column"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "map.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

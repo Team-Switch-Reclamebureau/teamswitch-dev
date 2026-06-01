@@ -1,0 +1,24 @@
+section.hero {
+	.wrapper {
+		padding-top: 0;
+
+		@include tablet{
+			padding-inline: 0;
+		}
+
+		> .acf-innerblocks-container{
+			gap: 2rem 0;
+			
+			& > .column:not(.media-column) {
+				max-width: calc(($size-large-width / 2) - 2rem);
+				display: flex;
+				align-items: center;
+
+				@include tablet {
+					@include padding;
+					padding-left: 0;	
+				}
+			}
+		}
+	}
+}

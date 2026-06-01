@@ -1,0 +1,29 @@
+div.spacer {
+
+    &.spacer--small {
+        height: 2rem;
+    }
+
+    &.spacer--medium {
+        height: 4rem;
+    }
+
+    &.spacer--large {
+        height: 8rem;
+    }
+}
+
+// editor styling
+.wp-block div.spacer {
+    border-block: dotted 2px var(--accent);
+
+    &::after {
+        content: 'spacer';
+        display: grid;
+        place-items: center;
+        position: absolute;
+        inset: 0;
+        margin: auto;
+        color: var(--accent);
+    }
+}

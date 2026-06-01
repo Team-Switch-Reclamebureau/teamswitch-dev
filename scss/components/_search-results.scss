@@ -1,0 +1,135 @@
+section.search-results {
+	margin-top: var(--header-height);
+
+	.wrapper {
+		.container {
+			display: flex;
+			flex-direction: column;
+			width: 100%;
+			margin: 0 auto;
+			gap: 2rem;
+
+			@include desktop {
+				max-width: 75%;
+			}
+
+			.search-title {
+				margin-bottom: 2rem;
+			}
+
+			.search-form {
+				position: relative;
+				display: flex;
+				flex-direction: column;
+				width: 100%;
+				gap: 1rem;
+
+				@include tablet {
+					flex-direction: row;
+					flex-wrap: nowrap;
+				}
+
+				input {
+					position: relative;
+					@include shape;
+					flex-shrink: 1;
+					min-height: 100%;
+				}
+
+				::placeholder {
+					color: var(--base-text);
+					opacity: 0.5;
+				}
+
+				button {
+					flex-shrink: 0;
+				}
+			}
+
+			.search-results {
+				display: flex;
+				flex-direction: column;
+
+				.search-result {
+					position: relative;
+					display: flex;
+					flex-direction: column;
+					width: 100%;
+					padding: 1rem;
+					margin-bottom: 1rem;
+					@include outline;
+					@include shape;
+					text-decoration: none;
+					transition: all 300ms ease;
+
+					&:hover {
+						background-color: var(--alt);
+					}
+
+					.heading {
+						position: relative;
+						display: flex;
+						flex-direction: row;
+						align-items: center;
+						gap: 0.5rem;
+						justify-content: space-between;
+						z-index: 1;
+
+						h1,
+						h2,
+						h3 {
+							color: var(--base-text);
+							font-size: var(--fs-xl);
+						}
+
+						.post-type-label {
+							position: relative;
+							height: fit-content;
+							text-wrap: nowrap;
+							padding: 0.25rem 1rem;
+							background-color: var(--accent-secondary);
+							color: var(--accent-secondary-text);
+							@include shape;
+							font-size: var(--fs-xs);
+							text-transform: uppercase;
+							font-weight: medium;
+						}
+					}
+
+					.content {
+						margin-top: 0.5rem;
+
+						h1,
+						h2 {
+							font-size: var(--fs-l);
+							margin-bottom: 0.25rem;
+						}
+
+						h3,
+						h4 {
+							font-size: var(--fs-m);
+							margin-bottom: 0.25rem;
+						}
+
+						.search-result-text {
+							color: var(--base-text);
+						}
+					}
+				}
+			}
+
+			.no-results-message {
+				margin-top: 4rem;
+				p {
+					font-size: var(--fs-m);
+					text-align: center;
+				}
+			}
+
+			.highlight {
+				background-color: var(--accent-secondary);
+				font-weight: bold;
+			}
+		}
+	}
+}

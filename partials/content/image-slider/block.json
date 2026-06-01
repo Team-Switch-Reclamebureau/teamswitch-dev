@@ -1,0 +1,24 @@
+{
+	"name": "switch/image-slider",
+	"title": "Image slider",
+	"description": "All image-slider block",
+	"category": "switch-content",
+	"icon": "format-gallery",
+	"apiVersion": 3,
+	"keywords": ["image-slider", "switch"],
+	"parent": ["switch/column"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "image-slider.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

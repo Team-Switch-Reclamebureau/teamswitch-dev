@@ -1,0 +1,91 @@
+// variables
+$size-mobile: 20rem;
+$size-tablet: 50rem;
+$size-desktop: 80rem;
+$size-wide: 120rem;
+$size-small-width: 50rem; // magic number // 1200px; // 4rem + 1200px + 4rem = 1208px
+$size-medium-width: 70rem; // magic number // 1200px; // 4rem + 1200px + 4rem = 1208px
+$size-large-width: 90rem; // magic number // 1792px; // 4rem + 1792px + 4rem  = 1920px
+$size-max-text-width: 40rem;
+$size-menu: 75rem;
+
+:root {
+	--size-mobile: 20rem;
+	--size-tablet: 50rem;
+	--size-desktop: 80rem;
+	--size-wide: 120rem;
+	--size-small-width: 50rem;
+	--size-medium-width: 70rem;
+	--size-large-width: 90rem;
+	--size-max-text-width: 40rem;
+	--size-menu: 75rem;
+
+	--cl-white: #ffffff;
+	--cl-grey-50: #fafafa;
+	--cl-grey-100: #f5f5f5;
+	--cl-grey-200: #eeeeee;
+	--cl-grey-300: #e0e0e0;
+	--cl-grey-400: #bdbdbd;
+	--cl-grey-500: #9e9e9e;
+	--cl-grey-600: #757575;
+	--cl-grey-700: #616161;
+	--cl-grey-800: #424242;
+	--cl-grey-900: #212121;
+	--cl-black: #000000;
+
+	// https://materialui.co/colors
+	--cl-teal-50: hsl(177, 41%, 96%); // original: #E0F2F1;
+	--cl-teal-100: #b2dfdb;
+	--cl-teal-200: #80cbc4;
+	--cl-teal-300: #4db6ac;
+	--cl-teal-400: #26a69a;
+	--cl-teal-500: #009688;
+	--cl-teal-600: #00897b;
+	--cl-teal-700: #00796b;
+	--cl-teal-800: #00695c;
+	--cl-teal-900: #004d40;
+
+	--cl-yellow-A100: #ffff8d;
+	--cl-yellow-A200: #ffff00;
+
+	--cl-red-500: #f44336;
+	--cl-orange-500: #ff9800;
+	--cl-yellow-500: #ffeb3b;
+	--cl-green-500: #4caf50;
+
+	// --cl-background: var(--cl-white);
+	// --cl-background-alt: var(--cl-teal-50);
+	// --cl-foreground: var(--cl-grey-800);
+	// --cl-foreground-alt: var(--cl-grey-900);
+
+	// --cl-primary: var(--cl-teal-800);
+	// --cl-primary-text: var(--cl-grey-100);
+	// --cl-secondary: var(--cl-yellow-A100);
+	// --cl-secondary-text: var(--cl-grey-800);
+
+	--cl-error: var(--cl-red-500);
+	--cl-error-text: var(--cl-white);
+	--cl-warning: var(--cl-orange-500);
+	--cl-warning-text: var(--cl-white);
+	--cl-success: var(--cl-green-500);
+	--cl-success-text: var(--cl-white);
+
+	// font
+	--ff-primary: 'sofia-pro-variable', sans-serif;
+	--ff-secondary: 'Work Sans', sans-serif;
+	--ff-tertiary: 'Vujahday Script', cursive;
+	font-size: 16px;
+	--fs-xs: 0.875rem;
+	--fs-s: 1rem;
+	--fs-m: clamp(1.125rem, 2vw, 1.25rem);
+	--fs-l: clamp(1.25rem, 2.5vw, 1.5rem);
+	--fs-xl: clamp(1.5rem, 3vw, 2rem);
+	--fs-xxl: clamp(2rem, 4vw, 3.5rem);
+	--fs-xxxl: clamp(3rem, 6vw, 5rem);
+
+	--br: 1.5rem;
+	--br-inner: calc(var(--br) - 1rem);
+
+	--transition-duration: 300ms;
+	--transition-duration-short: 150ms;
+}

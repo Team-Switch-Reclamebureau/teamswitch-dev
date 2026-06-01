@@ -1,0 +1,24 @@
+{
+	"name": "switch/button",
+	"title": "Button",
+	"description": "One or more buttons",
+	"category": "switch-content",
+	"icon": "button",
+	"apiVersion": 3,
+	"keywords": ["button", "switch"],
+	"parent": ["switch/column"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "button.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

@@ -1,0 +1,47 @@
+div.breadcrumbs {
+	width: 100%;
+
+	.breadcrumbs-container {
+		display: flex;
+		flex-direction: row;
+		justify-content: flex-start;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.5rem;
+
+		svg {
+			fill: currentColor;
+			height: 1.25rem;
+			aspect-ratio: 1/1;
+
+			&.home {
+				opacity: 0.75;
+			}
+
+			&.chevron {
+				rotate: -90deg;
+				opacity: 0.5;
+				height: 1rem;
+			}
+		}
+		a,
+		p {
+			color: currentColor;
+			display: flex;
+			align-items: center;
+			height: 3rem;
+		}
+
+		a {
+			transition: color 150ms ease;
+
+			&:hover {
+				opacity: 0.75;
+			}
+		}
+
+		p.child {
+			font-weight: bold;
+		}
+	}
+}

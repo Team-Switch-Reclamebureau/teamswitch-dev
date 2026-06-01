@@ -1,0 +1,43 @@
+section.marquee {
+    overflow: hidden;
+    
+    .wrapper {
+        display: grid;
+        place-items: center;
+        padding-block: 0;
+        height: 4rem;
+
+        @include tablet {
+            height: 6rem;
+        }
+    }
+
+	.marquee-text-track {
+		display: flex;
+		padding-left: 4.8rem;
+		gap: 4.8rem;
+		width: max-content;
+		animation: marquee-move-text var(--speed, 20s) linear infinite
+			var(--direction, forwards);
+
+        p {
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+	}
+
+	@keyframes marquee-move-text {
+        from {
+            transform: translateX(-10%);
+        }
+		to {
+			transform: translateX(-20%);
+		}
+	}
+
+    &:hover {
+        .marquee-text-track {
+            animation-play-state: paused;
+        }
+    }
+}

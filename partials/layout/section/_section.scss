@@ -1,0 +1,204 @@
+section.section {
+	background-size: cover;
+	background-position: center;
+
+	.wrapper {
+		container-type: inline-size;
+	}
+
+	&.floating {
+		background-color: transparent;
+
+		.wrapper {
+			background-color: var(--base);
+			background-size: cover;
+			background-position: center;
+			background-repeat: no-repeat;
+			@include shape;
+		}
+	}
+
+	// columns
+	> .wrapper > .acf-innerblocks-container {
+		display: flex;
+		flex-direction: row;
+		flex-wrap: wrap;
+		@include gap;
+
+		> div {
+			width: 100%;
+		}
+
+		@include tablet {
+			--gap: 2rem;
+			flex-wrap: nowrap;
+
+			> div {
+				width: calc(50% - var(--gap) / 2);
+				width: 100%;
+				flex-grow: 1;
+				flex-shrink: 1;
+			}
+		}
+		
+		@include desktop {
+			--gap: 4rem;
+			flex-wrap: nowrap;
+
+			> div {
+				position: relative;
+				width: 100%;
+				flex-grow: 1;
+				flex-shrink: 1;
+
+				&::before {
+					content: '';
+					position: absolute;
+					top: 1rem;
+					left: 1rem;
+					display: none; // DEV: uncomment this to show the column weight
+				}
+
+				&.span-1 {
+					&::before {
+						content: '1';
+					}
+					flex-basis: 33.3%;
+				}
+
+				&.span-2 {
+					&::before {
+						content: '2';
+					}
+					flex-basis: 50%;
+				}
+				&.span-3 {
+					&::before {
+						content: '3';
+					}
+					flex-basis: 66.6%;
+				}
+				&.span-4 {
+					&::before {
+						content: '4';
+					}
+					flex-basis: 100%;
+				}
+			}
+
+			// /* one item */
+			// > div:first-child:nth-last-child(1) {
+			// 	width: 100%;
+			// }
+
+			// /* two items */
+			// > div:first-child:nth-last-child(2),
+			// > div:first-child:nth-last-child(2) ~ div {
+			// 	--children: 2;
+			// 	width: calc(50% - calc(var(--gap) * calc(var(--children) - 1) / var(--children)));
+
+			// 	&.span-2,
+			// 	&.span-3,
+			// 	&.span-4,
+			// 	&:only-child {
+			// 		width: calc(100% - calc(var(--gap) * calc(var(--children) - 1) / var(--children)));
+			// 	}
+			// }
+
+			// /* three items */
+			// > div:first-child:nth-last-child(3),
+			// > div:first-child:nth-last-child(3) ~ div {
+			// 	--children: 3;
+			// 	width: calc(33.3% - calc(var(--gap) * calc(var(--children) - 1) / var(--children)));
+			// }
+
+			// /* four items */
+			// > div:first-child:nth-last-child(4),
+			// > div:first-child:nth-last-child(4) ~ div {
+			// 	--children: 4;
+			// 	width: calc(25% - calc(var(--gap) * calc(var(--children) - 1) / var(--children)));
+			// }
+		}
+	}
+
+	// column widths
+	&.column-size--33-67 {
+		> .wrapper > .acf-innerblocks-container {
+			@include desktop {
+				grid-template-columns: 1fr 2fr;
+			}
+		}
+	}
+	&.column-size--67-33 {
+		> .wrapper > .acf-innerblocks-container {
+			@include desktop {
+				grid-template-columns: 2fr 1fr;
+			}
+		}
+	}
+
+	// mobile reverse
+	&.reverse {
+		> .wrapper > .acf-innerblocks-container {
+			.column:nth-child(1) {
+				order: 2;
+				@include tablet {
+					order: unset;
+				}
+			}
+		}
+	}
+
+	// horizontal alignment
+	&.h-align--start {
+		> .wrapper > .acf-innerblocks-container {
+			justify-content: start;
+		}
+	}
+	&.h-align--center {
+		> .wrapper > .acf-innerblocks-container {
+			justify-content: center;
+		}
+	}
+	&.h-align--end {
+		> .wrapper > .acf-innerblocks-container {
+			justify-content: end;
+		}
+	}
+
+	// vertical alignment
+	&.v-align--top {
+		> .wrapper > .acf-innerblocks-container {
+			align-items: start;
+			.column {
+				justify-content: start;
+			}
+		}
+	}
+	&.v-align--middle {
+		> .wrapper > .acf-innerblocks-container {
+			align-items: center;
+			.column {
+				justify-content: center;
+			}
+		}
+	}
+	&.v-align--bottom {
+		> .wrapper > .acf-innerblocks-container {
+			align-items: end;
+			.column {
+				justify-content: end;
+			}
+		}
+	}
+	&.same-height {
+		> .wrapper > .acf-innerblocks-container {
+			.column {
+				display: flex;
+				flex-direction: column;
+				flex-grow: 1;
+				height: 100%;
+			}
+		}
+	}
+}

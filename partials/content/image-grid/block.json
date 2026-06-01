@@ -1,0 +1,24 @@
+{
+	"name": "switch/image-grid",
+	"title": "Image grid",
+	"description": "All image-grid block",
+	"category": "switch-content",
+	"icon": "grid-view",
+	"apiVersion": 3,
+	"keywords": ["image-grid", "switch"],
+	"parent": ["switch/column"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "image-grid.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

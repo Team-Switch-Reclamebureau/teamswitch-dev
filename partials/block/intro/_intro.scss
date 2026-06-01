@@ -1,0 +1,18 @@
+section.intro {
+	.wrapper {
+		padding-top: 0;
+	}
+
+	.image-container {
+		max-height: 60vh;
+		border-top-left-radius: 0;
+		border-top-right-radius: 0;
+	}
+
+	.column:not(.media-column) {
+		padding-top: 2rem;
+		@include padding-inline;
+		margin-inline: auto;
+		max-width: 800px;
+	}
+}

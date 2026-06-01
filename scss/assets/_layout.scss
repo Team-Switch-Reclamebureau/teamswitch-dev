@@ -1,0 +1,188 @@
+html {
+	width: 100%;
+	scroll-behavior: smooth;
+	scroll-padding-top: var(--header-height);
+	container-type: inline-size;
+
+	body {
+		width: 100%;
+		transition: opacity var(--transition-duration) ease;
+		position: relative;
+		min-height: 100lvh;
+
+		display: flex;
+		flex-direction: column;
+
+		// &.admin-bar {
+		// 	--_admin-bar-height: 48px;
+		// 	@include custom(783px) {
+		// 		--_admin-bar-height: 32px;
+		// 	}
+
+		// 	header {
+		// 		top: var(--_admin-bar-height);
+		// 	}
+		// }
+
+		main {
+			flex-grow: 1;
+			article {
+				display: flex;
+				flex-direction: column;
+				isolation: isolate;
+			}
+		}
+
+		footer.footer {
+			margin-top: auto;
+		}
+	}
+
+	// hide the WPML development site banner
+	.otgs-development-site-front-end {
+		display: none !important;
+	}
+}
+
+// sections with the same "bg-" class following each other need to lose the margin-top. only when both of them are not ".floating"
+// check _themes.scss and include all the "bg-" classes you have there
+section:not(.floating).bg-white + section:not(.floating).bg-white,
+section:not(.floating).bg-light + section:not(.floating).bg-light,
+section:not(.floating).bg-dark + section:not(.floating).bg-dark,
+section:not(.floating).bg-black + section:not(.floating).bg-black,
+section:not(.floating).bg-primary + section:not(.floating).bg-primary,
+section:not(.floating).bg-secondary + section:not(.floating).bg-secondary,
+section:not(.floating).bg-success + section:not(.floating).bg-success,
+section:not(.floating).bg-error + section:not(.floating).bg-error,
+section:not(.floating).bg-warning + section:not(.floating).bg-warning {
+	.wrapper {
+		padding-top: 0;
+	}
+}
+
+section.floating + section:not(.bg-white, .bg-transparent) {
+	margin-top: 1rem;
+	@include tablet {
+		margin-top: 2rem;
+	}
+	@include desktop {
+		margin-top: 4rem;
+	}
+}
+
+// if the last section is floating, add margin-bottom
+section.floating:last-child {
+	margin-bottom: 2rem;
+	@include tablet {
+		margin-bottom: 4rem;
+	}
+	@include desktop {
+		margin-bottom: 6rem;
+	}
+}
+
+section,
+header.header,
+footer.footer {
+	position: relative;
+	@include padding-inline;
+
+	&.floating .wrapper {
+		@include padding-inline;
+	}
+
+	.wrapper {
+		width: 100%;
+		max-width: $size-large-width;
+		margin: 0 auto;
+		@include padding-block;
+
+		&.width-small {
+			max-width: $size-small-width;
+		}
+
+		&.width-medium {
+			max-width: $size-medium-width;
+		}
+
+		&.width-large {
+			max-width: $size-large-width;
+		}
+
+		&.width-full {
+			max-width: 100%;
+			padding-inline: 0 !important;
+		}
+
+		&.height-auto {}
+
+		&.height-medium {
+			padding-block: 2rem;
+
+			@include tablet {
+				padding-block: 4rem;
+			}
+
+			@include desktop {
+				padding-block: 8rem;
+			}
+		}
+
+		&.height-large {
+			padding-block: 2rem;
+
+			@include tablet {
+				padding-block: 8rem;
+			}
+
+			@include desktop {
+				padding-block: 16rem;
+			}
+		}
+
+		&.height-full {
+			min-height: calc(100dvh - var(--header-height) - 4rem);
+			@include tablet {
+				min-height: calc(100dvh - var(--header-height) - 6rem);
+			}
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+			align-items: center;
+
+			.acf-innerblocks-container {
+				height: 100%;
+				width: 100%;
+			}
+		}
+
+		.introduction {
+			padding-bottom: 2rem;
+			max-width: 800px;
+		}
+	}
+}
+
+// dotdotdot (creates .dotdotdot--1 ... .dotdotdot--12)
+$dotdotdot-lines: 12;
+@for $i from 1 through $dotdotdot-lines {
+	.dotdotdot--#{$i} {
+		display: -webkit-box;
+		-webkit-line-clamp: $i;
+		line-clamp: $i; // for later when it's supported https://caniuse.com/?search=line-clamp
+		-webkit-box-orient: vertical;
+		overflow: hidden;
+	}
+}
+
+.dotdotdot {
+	display: -webkit-box;
+	-webkit-line-clamp: 3;
+	line-clamp: 3; // for later when it's supported https://caniuse.com/?search=line-clamp
+	-webkit-box-orient: vertical;
+	overflow: hidden;
+}
+
+.display-none {
+	display: none !important;
+}

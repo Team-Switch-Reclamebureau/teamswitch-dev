@@ -1,0 +1,23 @@
+{
+	"name": "switch/usp-banner",
+	"title": "USP-banner",
+	"description": "Display multiple USPs in a banner.",
+	"category": "switch-block",
+	"icon": "megaphone",
+	"apiVersion": 3,
+	"keywords": ["usp-banner", "switch"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "usp-banner.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

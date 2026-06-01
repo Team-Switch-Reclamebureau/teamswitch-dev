@@ -1,0 +1,24 @@
+{
+	"name": "switch/code",
+	"title": "Code",
+	"description": "Embed custom code in your site",
+	"category": "switch-content",
+	"icon": "editor-code",
+	"apiVersion": 3,
+	"keywords": ["code", "switch"],
+	"parent": ["switch/column"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "code.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

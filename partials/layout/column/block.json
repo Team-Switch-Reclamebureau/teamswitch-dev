@@ -1,0 +1,28 @@
+{
+	"name": "switch/column",
+	"title": "Layout: Column",
+	"description": "A column of content",
+	"category": "switch-layout",
+	"icon": "text-page",
+	"apiVersion": 3,
+	"keywords": ["column", "switch"],
+	"parent": ["switch/section"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "column.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": false,
+		"alignContent": false,
+		"mode": true,
+		"background": {
+			"backgroundImage": true,
+			"backgroundSize": true
+		}
+	},
+	"example": {}
+}

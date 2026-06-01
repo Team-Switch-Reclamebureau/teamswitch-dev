@@ -1,0 +1,37 @@
+div.column {
+	
+	&[class*='bg-'] {
+		@include shape;
+		padding: 1rem;
+		@include tablet {
+			padding: 2rem;
+		}
+	}
+
+	> .acf-innerblocks-container {
+		display: flex;
+		flex-direction: column;
+		gap: 2rem;
+		container-type: inline-size;
+		width: 100%;
+	}
+
+	&.start {
+		.text-container, .btn-container {
+			@extend .start;
+		}
+	}
+	&.center {
+		:not(.card) {
+			> .text-container, .btn-container {
+				@extend .center;
+			}
+		}
+	}
+	&.end {
+		.text-container, .btn-container {
+			@extend .end;
+		}
+	}
+}
+

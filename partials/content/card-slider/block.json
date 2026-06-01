@@ -1,0 +1,24 @@
+{
+	"name": "switch/card-slider",
+	"title": "Card slider",
+	"description": "All card-slider block",
+	"category": "switch-content",
+	"icon": "leftright",
+	"apiVersion": 3,
+	"keywords": ["card-slider", "switch"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "card-slider.php"
+	},
+	"parent": ["switch/column"],
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

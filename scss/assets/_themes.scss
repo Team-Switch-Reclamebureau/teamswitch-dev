@@ -1,0 +1,103 @@
+// colors and theming
+// --base: background color
+// --base-text: foreground color (text)
+// --alt: alternative background color (e.g. for sections)
+// --alt-text: alternative foreground color (e.g. for sections)
+// --accent: accent color (H1, H2, buttons, ul/li, blockquote, links)
+// --accent-text: button color on hover
+// --accent-secondary: accent color for secondary elements (H3, blockquote, em)
+
+html {
+	accent-color: var(--cl-yellow-A200);
+
+	body {
+		background-color: var(--cl-white);
+		color: var(--cl-teal-900);
+	}
+}
+
+[class*='bg-'] {
+	--base: var(--cl-white);
+	--base-text: var(--cl-teal-900);
+	--alt: var(--cl-white);
+	--alt-text: var(--cl-teal-900);
+
+	--accent: var(--cl-teal-800);
+	--accent-text: var(--cl-white);
+	--accent-secondary: var(--cl-yellow-A200);
+	--accent-secondary-text: var(--cl-grey-900);
+
+	background-color: var(--base);
+	color: var(--base-text);
+}
+
+.bg-white,
+.bg-transparent {
+	--alt: var(--cl-teal-50);
+	--alt-text: var(--cl-teal-900);
+}
+
+.bg-transparent {
+	// white but the background is transparent
+	background-color: transparent;
+}
+
+.bg-light {
+	// white but swapped
+	--base: var(--cl-teal-50);
+	--base-text: var(--cl-teal-900);
+}
+
+.bg-dark {
+	--base: var(--cl-grey-900);
+	--base-text: var(--cl-grey-100);
+	--alt: var(--cl-grey-800);
+	--alt-text: var(--cl-grey-100);
+
+	--accent: var(--cl-teal-100);
+	--accent-text: var(--cl-black);
+}
+.bg-black {
+	--base: var(--cl-black);
+	--base-text: var(--cl-grey-100);
+	--alt: var(--cl-grey-900);
+	--alt-text: var(--cl-grey-100);
+
+	--accent: var(--cl-teal-100);
+	--accent-text: var(--cl-black);
+}
+
+.bg-primary {
+	--base: var(--cl-teal-800);
+	--base-text: var(--cl-grey-100);
+	--alt: var(--cl-teal-700);
+	--alt-text: var(--cl-grey-100);
+
+	--accent: var(--cl-grey-100);
+	--accent-text: var(--cl-teal-800);
+}
+.bg-secondary {
+	--base: var(--cl-yellow-A200);
+	--base-text: var(--cl-grey-900);
+	--alt: var(--cl-yellow-A100);
+	--alt-text: var(--cl-grey-900);
+
+	--accent: var(--cl-grey-900);
+	--accent-text: var(--cl-yellow-A100);
+	--accent-secondary: var(--cl-grey-900);
+	--accent-secondary-text: var(--cl-yellow-A100);
+}
+
+.bg-success {
+	--base: var(--cl-success);
+	--base-text: var(--cl-success-text);
+}
+
+.bg-error {
+	--base: var(--cl-error);
+	--base-text: var(--cl-error-text);
+}
+.bg-warning {
+	--base: var(--cl-warning);
+	--base-text: var(--cl-warning-text);
+}

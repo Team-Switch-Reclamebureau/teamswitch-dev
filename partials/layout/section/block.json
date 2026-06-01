@@ -1,0 +1,27 @@
+{
+	"name": "switch/section",
+	"title": "Section",
+	"description": "A section with one or more columns",
+	"category": "switch-layout",
+	"icon": "columns",
+	"apiVersion": 3,
+	"keywords": ["section", "switch"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "section.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true,
+		"background": {
+			"backgroundImage": true,
+			"backgroundSize": true
+		}
+	},
+	"example": {}
+}

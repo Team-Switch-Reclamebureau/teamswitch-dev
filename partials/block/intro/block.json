@@ -1,0 +1,23 @@
+{
+	"name": "switch/intro",
+	"title": "Intro",
+	"description": "All intro block",
+	"category": "switch-block",
+	"icon": "heading",
+	"apiVersion": 3,
+	"keywords": ["intro", "switch"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "intro.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

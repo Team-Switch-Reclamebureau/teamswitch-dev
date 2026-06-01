@@ -1,0 +1,24 @@
+{
+	"name": "switch/cta",
+	"title": "CTA",
+	"description": "Small colorful Call To Action",
+	"category": "switch-block",
+	"icon": "bell",
+	"apiVersion": 3,
+	"keywords": ["cta", "switch"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"mode": "preview",
+		"postTypes": [],
+		"renderTemplate": "cta.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

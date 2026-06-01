@@ -1,0 +1,24 @@
+{
+	"name": "switch/divider",
+	"title": "Divider",
+	"description": "All divider block",
+	"category": "switch-content",
+	"icon": "minus",
+	"apiVersion": 3,
+	"keywords": ["divider", "switch"],
+	"parent": ["switch/column"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "divider.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

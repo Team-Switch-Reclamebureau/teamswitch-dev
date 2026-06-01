@@ -1,0 +1,131 @@
+body {
+	font-family: var(--ff-primary);
+	font-size: var(--fs-s);
+	line-height: 1.5;
+	font-weight: regular;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+	font-family: var(--ff-primary);
+	font-weight: bold;
+	line-height: 1.25;
+	position: relative;
+	z-index: 1;
+	white-space: unset;
+	text-wrap: balance;
+	font-weight: 800;
+	color: var(--accent);
+
+	em,
+	strong {
+		color: var(--accent-secondary, var(--cl-secondary));
+	}
+}
+
+h1 {
+	font-family: var(--ff-tertiary);
+	font-size: var(--fs-xxxl);
+	line-height: 1;
+
+	word-break: break-word;
+	hyphens: auto;
+}
+h2 {
+	font-size: var(--fs-xxl);
+	line-height: 1;
+}
+
+h3 {
+	font-size: var(--fs-xl);
+	line-height: 1.1;
+}
+
+h4 {
+	font-size: var(--fs-l);
+	line-height: 1.2;
+}
+
+h5 {
+	font-size: var(--fs-m);
+	line-height: 1.2;
+}
+
+p {
+	text-wrap: pretty;
+	a {
+		color: var(--accent, currentColor);
+		text-decoration-color: var(--accent, currentColor);
+
+		// &,
+		&:not(.button),
+		&:visited,
+		&:active,
+		&:focus {
+			cursor: pointer;
+			color: var(--accent, currentColor);
+		}
+	}
+}
+
+::selection {
+	background-color: var(--accent, black);
+	color: var(--accent-text, white);
+	text-shadow: none;
+}
+
+a {
+	text-decoration: none;
+	color: var(--accent, currentColor);
+	// color: currentColor;
+	text-decoration-color: var(--accent, var(--cl-primary));
+
+	&:hover {
+		text-decoration: underline;
+	}
+}
+
+blockquote {
+	position: relative;
+	display: block;
+	font-size: var(--fs-l);
+	padding: 1rem;
+	@include tablet {
+		padding: 2rem;
+	}
+	@include shape;
+	font-style: italic;
+
+	background-color: var(--alt);
+	color: var(--alt-text);
+}
+
+strong {
+	font-weight: bold;
+}
+
+em {
+	font-style: italic;
+}
+
+kbd {
+	border: 2px solid var(--base-text);
+	border-radius: 0.125rem;
+	padding: 0 0.5rem;
+	margin-right: 0.5ch;
+}
+
+del {
+	font-weight: bold;
+}
+
+// fix for split-text text-wrap: balance not working
+// source: https://gsap.com/docs/v3/Plugins/SplitText/#tips--limitations
+.split-text {
+	text-wrap: initial;
+	font-kerning: none;
+	text-rendering: optimizeSpeed;
+}

@@ -1,0 +1,44 @@
+.features {
+
+    .btn-container + & {
+        margin-top: -1rem;
+    }
+
+    ul {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 1rem;
+        width: fit-content;
+        margin-top: 0;
+        padding-left: 0;
+
+        @include tablet {
+            gap: 2rem;
+        }
+
+        li {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: row;
+            gap: 0.25rem;
+            font-size: var(--fs-xs);
+            list-style-type: none;
+
+            .icon {
+                width: auto;
+                height: auto;
+                max-width: 1.5rem;
+                color: var(--accent);
+                
+                .dashicons {
+                    width: auto;
+                    height: auto;
+                    font-size: 1.5rem;
+                }
+            }
+        }
+    }
+}
+								

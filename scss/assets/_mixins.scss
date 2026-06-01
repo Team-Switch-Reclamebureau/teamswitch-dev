@@ -1,0 +1,122 @@
+// container queries
+@mixin mobile {
+	@container (min-width: #{$size-mobile}) {
+		@content;
+	}
+}
+
+@mixin tablet {
+	@container (min-width: #{$size-tablet}) {
+		@content;
+	}
+}
+
+@mixin desktop {
+	@container (min-width: #{$size-desktop}) {
+		@content;
+	}
+}
+
+@mixin wide {
+	@container (min-width: #{$size-wide}) {
+		@content;
+	}
+}
+
+@mixin custom($size) {
+	@container (min-width:  #{$size}) {
+		@content;
+	}
+}
+
+@mixin menu {
+	@media only screen and (min-width: #{$size-menu}) {
+		@content;
+	}
+}
+
+// shadows
+@mixin shadow {
+	box-shadow: 0px 0px 8px 0 var(--base, var(--cl-background));
+	box-shadow: 0px 0px 8px 0 #00000040;
+}
+
+@mixin shadow-text {
+	text-shadow: var(--base, var(--cl-background)) 1px 0 10px;
+}
+
+@mixin outline {
+	outline: 2px solid var(--alt);
+}
+
+@mixin shape {
+	border-radius: var(--br);
+}
+@mixin shape-8 {
+	border-radius: calc(var(--br) - 8px);
+	@include tablet {
+		border-radius: calc(var(--br) - 8px);
+	}
+}
+@mixin shape-16 {
+	border-radius: calc(var(--br) - 16px);
+	@include tablet {
+		border-radius: calc(var(--br) - 16px);
+	}
+}
+@mixin shape-32 {
+	border-radius: calc(var(--br-) - 32px);
+	@include tablet {
+		border-radius: calc(var(--br) - 32px);
+	}
+}
+@mixin shape-padding {
+	border-radius: calc(var(--br) - 1.5rem);
+	@include tablet {
+		border-radius: calc(var(--br) - 2rem);
+	}
+	@include desktop {
+		border-radius: calc(var(--br) - 4rem);
+	}
+}
+
+// padding
+@mixin padding-inline {
+	padding-inline: 1rem;
+
+	@include tablet {
+		padding-inline: 2rem;
+	}
+
+	@include desktop {
+		padding-inline: 4rem;
+	}
+}
+@mixin padding-block {
+	padding-block: 1rem;
+
+	@include tablet {
+		padding-block: 2rem;
+	}
+
+	@include desktop {
+		padding-block: 4rem;
+	}
+}
+
+@mixin padding {
+	@include padding-inline;
+	@include padding-block;
+}
+
+@mixin gap {
+	gap: 2rem;
+
+	@include tablet {
+		gap: 2rem;
+	}
+
+	@include desktop {
+		gap: 4rem;
+	}
+}

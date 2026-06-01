@@ -1,0 +1,24 @@
+{
+	"name": "switch/cards",
+	"title": "Cards",
+	"description": "All cards block",
+	"category": "switch-content",
+	"icon": "index-card",
+	"apiVersion": 3,
+	"keywords": ["cards", "switch"],
+	"parent": ["switch/column"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "cards.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

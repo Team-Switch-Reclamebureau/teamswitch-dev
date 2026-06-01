@@ -1,0 +1,24 @@
+{
+	"name": "switch/wysiwyg",
+	"title": "WYSIWYG",
+	"description": "What You See Is What You Get",
+	"category": "switch-content",
+	"icon": "text",
+	"apiVersion": 3,
+	"keywords": ["wysiwyg", "switch"],
+	"parent": ["switch/column"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "wysiwyg.php"
+	},
+	"render_callback": "switch_wysiwyg_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

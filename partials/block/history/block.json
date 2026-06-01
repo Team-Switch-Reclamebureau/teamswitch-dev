@@ -1,0 +1,23 @@
+{
+	"name": "switch/history",
+	"title": "History",
+	"description": "All history block",
+	"category": "switch-block",
+	"icon": "backup",
+	"apiVersion": 3,
+	"keywords": ["history", "switch"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "history.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

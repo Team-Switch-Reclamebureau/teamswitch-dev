@@ -1,0 +1,24 @@
+{
+	"name": "switch/partners",
+	"title": "Partners",
+	"description": "Partner logos",
+	"category": "switch-content",
+	"icon": "groups",
+	"apiVersion": 3,
+	"keywords": ["partners", "switch"],
+	"parent": ["switch/column"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "partners.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

@@ -1,0 +1,25 @@
+{
+	"name": "switch/icon",
+	"title": "Icon",
+	"description": "Add an icon from dashicons or the media library",
+	"category": "switch-content",
+	"icon": "smiley",
+	"apiVersion": 3,
+	"keywords": ["icon", "switch"],
+	"parent": ["switch/column"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "icon.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": false,
+		"className": false,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}

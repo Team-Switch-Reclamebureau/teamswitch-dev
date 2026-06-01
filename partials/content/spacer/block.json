@@ -1,0 +1,24 @@
+{
+	"name": "switch/spacer",
+	"title": "Spacer",
+	"description": "Add some empty space between elements",
+	"category": "switch-content",
+	"icon": "editor-insertmore",
+	"apiVersion": 3,
+	"parent": ["switch/column"],
+	"keywords": ["spacer", "switch"],
+	"acf": {
+		"blockVersion": 3,
+		"hideFieldsInSidebar": true,
+		"postTypes": [],
+		"renderTemplate": "spacer.php"
+	},
+	"render_callback": "my_block_render_callback",
+	"supports": {
+		"align": false,
+		"anchor": true,
+		"alignContent": false,
+		"mode": true
+	},
+	"example": {}
+}
